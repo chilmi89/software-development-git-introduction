@@ -1,0 +1,5 @@
+- Nama lengkap      : Achmad Chilmi
+- NPM               : 231302023
+- Hobi              : Belajar bahasa pemrograman dan sepak bola
+- Bahasa pemrograman yang ingin dipelajari    : GO , python , javascript , java , PHP ,elixir
+- Target karier di bidang teknologi           : Backend Engineer
